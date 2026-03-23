@@ -584,7 +584,7 @@ const Contact = () => {
             {[
               { icon: <Github />, label: 'Github', url: 'https://github.com/Hritisha03' },
               { icon: <Twitter />, label: 'Twitter', url: '#' },
-              { icon: <Linkedin />, label: 'Linkedin', url: '#' },
+              { icon: <Linkedin />, label: 'Linkedin', url: 'https://www.linkedin.com/in/hritisha-choudhury/' },
             ].map((social, i) => (
               <motion.a
                 key={i}
