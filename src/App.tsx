@@ -279,7 +279,7 @@ const About = () => {
         >
           <div className="relative z-10 rounded-2xl overflow-hidden neon-border-purple aspect-[4/5]">
             <img 
-              src="https://picsum.photos/seed/about-hritisha/800/1000" 
+              src="\image.jpg"
               alt="Hritisha" 
               className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
               referrerPolicy="no-referrer"
