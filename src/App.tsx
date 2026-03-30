@@ -50,26 +50,26 @@ interface Skill {
 // --- Data ---
 const PROJECTS: Project[] = [
   {
-    title: "SoilSafe — AI-Based Soil Risk Assessment",
-    description: "A location-based, AI-assisted application for evaluating soil risk levels in flood-prone regions using geolocation inputs, leveraging machine learning models and explainable, data-driven insights.",
-    tags: ["Flutter", "Flask", "Scikit-learn", "Pandas", "NumPy"],
-    link: "https://github.com/Hritisha03/SoilSafe_app",
+    title: "Netflix Review Analyzer - NLP Text Classification Pipeline",
+    description: "Designed and implemented an end-to-end NLP pipeline on a kaggle Netflix user review dataset. Applied core NLP techniques including tokenization, stopword removal, and stemming. Conducted EDA to extract dominant sentiment signals.",
+    tags: ["Python", "NLTK", "scikit-learn", "Pandas", "Matplotlib"],
+    link: "https://github.com/Hritisha03/Netflix-Review-Analyzer",
     image: ""
   },
   {
-    title: "Netflix Review Analyzer",
-    description: "NLP pipeline for analyzing user reviews, featuring tokenization, stopword filtering, and word frequency analysis.",
-    tags: ["Python", "NLP", "NLTK", "Data Analysis"],
-    link: "https://github.com/Hritisha03/Netflix-Review-Analyzer",
+    title: "SoilSafe - AI-Based Soil Risk Classification System",
+    description: "Led as Project & ML Lead. Architected a supervised ML model to predict soil risk levels from geolocation data. Directed deployment via Flask REST API and overseen integration with a Flutter mobile frontend.",
+    tags: ["Python", "scikit-learn", "Flask", "Flutter", "Dart", "REST API"],
+    link: "https://github.com/Hritisha03/SoilSafe_app",
     image: ""
   }
 ];
 
 const SKILLS: Skill[] = [
-  { name: "AI Engineering", level: 85, icon: <Cpu className="w-5 h-5" /> },
-  { name: "Frontend Development", level: 90, icon: <Globe className="w-5 h-5" /> },
-  { name: "Data Preprocessing", level: 80, icon: <Terminal className="w-5 h-5" /> },
-  { name: "Software Development", level: 85, icon: <Code2 className="w-5 h-5" /> }
+  { name: "Machine Learning & AI", level: 90, icon: <Cpu className="w-5 h-5" /> },
+  { name: "NLP & Text Processing", level: 85, icon: <Brain className="w-5 h-5" /> },
+  { name: "Frontend Development", level: 80, icon: <Globe className="w-5 h-5" /> },
+  { name: "Data Engineering", level: 85, icon: <Terminal className="w-5 h-5" /> }
 ];
 
 // --- Components ---
@@ -250,22 +250,16 @@ const About = () => {
           
           <div className="space-y-6 text-white/70 leading-relaxed text-lg">
             <p>
-              I’m a final-year Computer Science undergraduate with a strong focus on AI engineering, driven by the goal of building intelligent systems that solve real-world problems. I enjoy working on data-driven solutions and exploring how AI can be applied to create meaningful and impactful technologies.
+              I’m a Computer Science undergraduate at KIIT (graduating May 2027) with practical experience in machine learning and AI-powered application development. I have independently built and deployed ML classification models on real-world datasets, focusing on making complex outputs usable for non-technical users.
             </p>
             <p>
-              Recently, I’ve been focusing on generative AI, working on building systems that leverage retrieval-based approaches to provide context-aware and accurate responses. This has strengthened my understanding of modern AI architectures and real-world applications of intelligent systems.
+              My expertise lies in designing end-to-end NLP pipelines and building AI-based classification systems. I’m actively expanding my knowledge in Deep Learning, Generative AI, and Large Language Models (LLMs) to stay at the forefront of intelligent system development.
             </p>
             <p>
-              Alongside my interest in AI, I specialize in frontend development, where I design and build clean, responsive, and user-friendly interfaces.
+              Beyond AI, I have experience as a Frontend Developer, having worked on collaborative study platforms and implemented gamification features in agile environments. I enjoy the intersection of clean UI design and powerful backend intelligence.
             </p>
             <p>
-              I have worked on projects involving web development and AI-based systems, gaining hands-on experience in developing practical solutions and collaborating in team environments. These experiences have helped me strengthen my problem-solving skills and understand how to build scalable and efficient applications.
-            </p>
-            <p>
-              Currently, I am exploring 3D development to expand my skill set and move towards creating more interactive and immersive digital experiences. I am particularly interested in combining AI with modern interfaces to build next-generation applications.
-            </p>
-            <p>
-              I am open to opportunities where I can apply my skills, contribute to meaningful projects, and continue growing as an AI engineer and software developer.
+              I am currently seeking a Machine Learning Engineer or AI Engineer role where I can apply my skills in NLP, model evaluation, and feature engineering to solve complex professional challenges.
             </p>
           </div>
         </motion.div>
@@ -279,7 +273,7 @@ const About = () => {
         >
           <div className="relative z-10 rounded-2xl overflow-hidden neon-border-purple aspect-[4/5]">
             <img 
-              src="\image.jpg"
+              src="https://picsum.photos/seed/about-hritisha/800/1000" 
               alt="Hritisha" 
               className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
               referrerPolicy="no-referrer"
@@ -388,44 +382,47 @@ const WorkingOn = () => {
 const Skills = () => {
   const techStack = [
     {
-      category: "AI / ML",
+      category: "Machine Learning & AI",
       icon: <Brain className="w-5 h-5 text-cyber-blue" />,
       items: [
-        { name: "Machine Learning", icon: <Cpu className="w-4 h-4" /> },
-        { name: "Data Processing", icon: <Database className="w-4 h-4" /> },
-        { name: "NumPy", icon: <Layers className="w-4 h-4" /> },
-        { name: "Pandas", icon: <Database className="w-4 h-4" /> },
-        { name: "Visualization", icon: <BarChart3 className="w-4 h-4" /> }
+        { name: "Supervised Learning", icon: <Cpu className="w-4 h-4" /> },
+        { name: "Classification & Regression", icon: <Layers className="w-4 h-4" /> },
+        { name: "NLP (TF-IDF, Tokenization)", icon: <FileText className="w-4 h-4" /> },
+        { name: "Model Evaluation", icon: <BarChart3 className="w-4 h-4" /> },
+        { name: "Feature Engineering", icon: <Settings className="w-4 h-4" /> }
       ]
     },
     {
-      category: "Frontend",
-      icon: <Layout className="w-5 h-5 text-cyber-purple" />,
+      category: "Library & Tools",
+      icon: <Wrench className="w-5 h-5 text-cyber-purple" />,
       items: [
-        { name: "React", icon: <Globe className="w-4 h-4" /> },
-        { name: "HTML", icon: <FileCode className="w-4 h-4" /> },
-        { name: "CSS", icon: <Palette className="w-4 h-4" /> },
-        { name: "Responsive Design", icon: <Smartphone className="w-4 h-4" /> },
-        { name: "UI/UX", icon: <Palette className="w-4 h-4" /> }
+        { name: "scikit-learn", icon: <Cpu className="w-4 h-4" /> },
+        { name: "NumPy & Pandas", icon: <Database className="w-4 h-4" /> },
+        { name: "Matplotlib", icon: <BarChart3 className="w-4 h-4" /> },
+        { name: "NLTK", icon: <FileText className="w-4 h-4" /> },
+        { name: "Flask", icon: <Server className="w-4 h-4" /> }
       ]
     },
     {
-      category: "Languages",
+      category: "Languages & Deployment",
       icon: <Code2 className="w-5 h-5 text-cyber-blue" />,
       items: [
         { name: "Python", icon: <Terminal className="w-4 h-4" /> },
+        { name: "JavaScript", icon: <FileJson className="w-4 h-4" /> },
         { name: "Java", icon: <Cpu className="w-4 h-4" /> },
-        { name: "JavaScript", icon: <FileJson className="w-4 h-4" /> }
+        { name: "Git & GitHub", icon: <GitBranch className="w-4 h-4" /> },
+        { name: "VS Code", icon: <Monitor className="w-4 h-4" /> }
       ]
     },
     {
-      category: "Tools",
-      icon: <Wrench className="w-5 h-5 text-cyber-purple" />,
+      category: "Currently Learning",
+      icon: <Layers className="w-5 h-5 text-cyber-purple" />,
       items: [
-        { name: "Git", icon: <GitBranch className="w-4 h-4" /> },
-        { name: "GitHub", icon: <Github className="w-4 h-4" /> },
-        { name: "VS Code", icon: <Monitor className="w-4 h-4" /> },
-        { name: "Flask", icon: <Server className="w-4 h-4" /> }
+        { name: "Deep Learning", icon: <Cpu className="w-4 h-4" /> },
+        { name: "Neural Networks", icon: <Brain className="w-4 h-4" /> },
+        { name: "TensorFlow", icon: <Settings className="w-4 h-4" /> },
+        { name: "Generative AI", icon: <Cpu className="w-4 h-4" /> },
+        { name: "LLMs", icon: <Brain className="w-4 h-4" /> }
       ]
     }
   ];
@@ -584,7 +581,7 @@ const Contact = () => {
             {[
               { icon: <Github />, label: 'Github', url: 'https://github.com/Hritisha03' },
               { icon: <Twitter />, label: 'Twitter', url: '#' },
-              { icon: <Linkedin />, label: 'Linkedin', url: 'https://www.linkedin.com/in/hritisha-choudhury/' },
+              { icon: <Linkedin />, label: 'Linkedin', url: '#' },
             ].map((social, i) => (
               <motion.a
                 key={i}
@@ -665,114 +662,127 @@ const ResumePanel = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => void
 
             {/* Content - The Resume Viewer */}
             <div className="flex-1 overflow-y-auto p-4 md:p-8 bg-zinc-900/30">
-              <div className="max-w-[700px] mx-auto bg-white text-black p-8 md:p-12 shadow-2xl rounded-sm min-h-[1000px] font-serif">
+              <div className="max-w-[700px] mx-auto bg-white text-black p-8 md:p-12 shadow-2xl rounded-sm min-h-[1000px] font-sans">
                 {/* Resume Header */}
-                <div className="text-center border-b-[1.5px] border-black pb-6 mb-8">
+                <div className="text-center border-b-[1.5px] border-black pb-6 mb-6">
                   <h1 className="text-4xl font-bold tracking-tight mb-2">Hritisha Choudhury</h1>
-                  <p className="text-sm mb-1">Bhubaneswar, India</p>
-                  <div className="flex justify-center gap-4 text-sm text-blue-700">
+                  <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm text-gray-700">
+                    <span>Bhubaneswar, India</span>
+                    <span>|</span>
                     <a href="mailto:choudhuryhritisha03@gmail.com" className="hover:underline">choudhuryhritisha03@gmail.com</a>
                     <span>|</span>
                     <a href="https://github.com/Hritisha03" target="_blank" rel="noreferrer" className="hover:underline">github.com/Hritisha03</a>
+                    <span>|</span>
+                    <a href="https://linkedin.com/in/hritisha-choudhury" target="_blank" rel="noreferrer" className="hover:underline">linkedin.com/in/hritisha-choudhury</a>
                   </div>
-                  <p className="mt-4 font-sans font-semibold text-gray-700">
-                    Computer Science Undergraduate <br />
-                    AI Engineering — Frontend Development
+                  <p className="mt-3 text-sm font-medium text-gray-600">
+                    Portfolio: hritisha-choudhury.vercel.app
                   </p>
                 </div>
 
                 {/* Summary */}
-                <section className="mb-8">
-                  <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Summary</h2>
-                  <p className="text-[15px] leading-relaxed text-gray-800">
-                    Computer Science undergraduate interested in artificial intelligence, software development, and intelligent systems. 
-                    Experience building machine learning applications and developing clean, user-focused software solutions.
+                <section className="mb-6">
+                  <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Summary</h2>
+                  <p className="text-[13px] leading-relaxed text-gray-800">
+                    Computer Science undergraduate at KIIT (graduating May 2027) with practical experience in machine learning and AI-powered application development. Independently built and deployed ML classification models on real-world datasets. Actively expanding knowledge in Deep Learning, Generative AI, and Large Language Models (LLMs). Seeking a Machine Learning Engineer or AI Engineer role to apply and grow these skills in a professional environment.
                   </p>
                 </section>
 
-                {/* Technical Skills */}
-                <section className="mb-8">
-                  <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Technical Skills</h2>
-                  <div className="space-y-2 text-[15px]">
-                    <p><span className="font-bold">Languages:</span> Python, Java, JavaScript</p>
-                    <p><span className="font-bold">Frontend:</span> HTML, CSS, React</p>
-                    <p><span className="font-bold">AI & Data:</span> NumPy, Pandas, Data Preprocessing, Data Visualization</p>
-                    <p><span className="font-bold">Tools:</span> Git, GitHub, VS Code</p>
+                {/* Education */}
+                <section className="mb-6">
+                  <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Education</h2>
+                  <div className="mb-2">
+                    <div className="flex justify-between items-baseline">
+                      <h3 className="font-bold text-[14px]">Bachelor of Technology (B.Tech) - Computer Science</h3>
+                      <span className="text-[12px] font-medium">Expected: May 2027</span>
+                    </div>
+                    <p className="text-[13px] italic text-gray-700">Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, India</p>
+                    <p className="text-[12px] text-gray-800 mt-1">
+                      <span className="font-semibold">Relevant coursework:</span> Machine Learning, Data Structures and Algorithms, Database Management Systems (DBMS), Operating Systems, Application Development.
+                    </p>
                   </div>
                 </section>
 
                 {/* Projects */}
-                <section className="mb-8">
-                  <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Projects</h2>
-                  <div className="space-y-6">
+                <section className="mb-6">
+                  <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Projects</h2>
+                  <div className="space-y-4">
                     <div>
-                      <div className="flex justify-between items-baseline mb-1">
-                        <h3 className="font-bold text-[16px]">SoilSafe — AI-Based Soil Risk Assessment</h3>
-                        <span className="text-sm italic">GitHub</span>
+                      <div className="flex justify-between items-baseline mb-0.5">
+                        <h3 className="font-bold text-[14px]">Netflix Review Analyzer - NLP Text Classification Pipeline</h3>
+                        <span className="text-[11px] italic">GitHub</span>
                       </div>
-                      <ul className="list-disc ml-5 text-[14px] space-y-1 text-gray-800">
-                        <li>Developed an AI-assisted application to evaluate soil risk levels in flood-prone regions using geolocation inputs.</li>
-                        <li>Implemented a machine learning classification model to categorize soil risk levels (Low / Medium / High).</li>
-                        <li>Designed a simple and accessible interface enabling non-technical users to interpret environmental risk information.</li>
+                      <p className="text-[12px] text-gray-600 mb-1">Tech Stack: Python, NLTK, scikit-learn, Pandas, Matplotlib</p>
+                      <ul className="list-disc ml-4 text-[12px] space-y-0.5 text-gray-800">
+                        <li>Designed and implemented an end-to-end NLP pipeline on a kaggle Netflix user review dataset — covering data ingestion, text preprocessing, feature extraction, and analysis.</li>
+                        <li>Applied core NLP techniques including tokenization, stopword removal, and stemming.</li>
+                        <li>Conducted exploratory data analysis (EDA) to extract dominant sentiment signals and high-frequency keyword clusters; produced interpretable visualizations using Matplotlib.</li>
                       </ul>
                     </div>
                     <div>
-                      <div className="flex justify-between items-baseline mb-1">
-                        <h3 className="font-bold text-[16px]">Netflix Review Analyzer — NLP Text Analysis</h3>
-                        <span className="text-sm italic">GitHub</span>
+                      <div className="flex justify-between items-baseline mb-0.5">
+                        <h3 className="font-bold text-[14px]">SoilSafe - AI-Based Soil Risk Classification System</h3>
+                        <span className="text-[11px] italic">GitHub</span>
                       </div>
-                      <ul className="list-disc ml-5 text-[14px] space-y-1 text-gray-800">
-                        <li>Built a Python-based NLP pipeline to analyze user reviews from a Netflix dataset.</li>
-                        <li>Performed text preprocessing including tokenization, punctuation removal, and stopword filtering using NLTK.</li>
-                        <li>Conducted word frequency analysis to identify commonly occurring terms in user reviews.</li>
+                      <p className="text-[12px] text-gray-600 mb-1">Project Lead & Machine Learning Lead | Tech Stack: Python, scikit-learn, Flask, Flutter, Dart, REST API</p>
+                      <ul className="list-disc ml-4 text-[12px] space-y-0.5 text-gray-800">
+                        <li>Led the project end-to-end as Project Lead and ML Lead; architected and built a supervised machine learning classification model to predict soil risk levels (Low, Medium, High) from geolocation-based input features collected from flood-prone regions.</li>
+                        <li>Performed data preprocessing and feature engineering on geolocation data; trained and evaluated multiple classifiers to select the best-performing model based on classification metrics.</li>
+                        <li>Directed deployment strategy by building a Flask REST API to serve live model predictions and overseeing its integration with a Flutter mobile frontend, gaining hands-on experience in ML model deployment and API design.</li>
+                        <li>Designed the end-user interface to surface AI-generated risk assessments in plain, accessible language — practising the principle of making ML outputs usable for non-technical users.</li>
                       </ul>
                     </div>
                   </div>
                 </section>
 
-                {/* Hackathons */}
-                <section className="mb-8">
-                  <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Hackathons</h2>
+                {/* Experience */}
+                <section className="mb-6">
+                  <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Experience</h2>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-1">Smart India Hackathon (SIH) 2025</h3>
-                    <ul className="list-disc ml-5 text-[14px] space-y-1 text-gray-800">
-                      <li>Participated in India’s national-level innovation hackathon, collaborating in a team to design a technology driven solution for a real-world problem.</li>
-                      <li>Contributed to ideation, technical planning, and prototype development under time-constrained conditions.</li>
+                    <div className="flex justify-between items-baseline mb-0.5">
+                      <h3 className="font-bold text-[14px]">Frontend Developer - Team Member</h3>
+                      <span className="text-[12px] font-medium">Smart India Hackathon (SIH) Internal Round</span>
+                    </div>
+                    <p className="text-[13px] italic text-gray-700 mb-1">KIIT | Project: StudyHive</p>
+                    <ul className="list-disc ml-4 text-[12px] space-y-0.5 text-gray-800">
+                      <li>Participated in the internal SIH selection round at KIIT; worked in a cross-functional team to design and develop StudyHive, a real-time collaborative study platform with multiplayer study rooms.</li>
+                      <li>Implemented frontend UI components and gamification features including XP-based reward system and streak tracking; applied agile development practices.</li>
+                      <li>Delivered a working software prototype and presented the solution to an internal judging panel, practising technical communication and product demonstration skills.</li>
                     </ul>
                   </div>
                 </section>
 
-                {/* Education */}
-                <section className="mb-8">
-                  <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Education</h2>
-                  <div>
-                    <h3 className="font-bold text-[16px]">Kalinga Institute of Industrial Technology (KIIT)</h3>
-                    <div className="flex justify-between text-sm text-gray-700">
-                      <span>Bachelor of Technology — Computer Science</span>
-                      <span>Expected Graduation: 2027</span>
-                    </div>
+                {/* Skills */}
+                <section className="mb-6">
+                  <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Skills</h2>
+                  <div className="grid grid-cols-1 gap-y-1.5 text-[12px]">
+                    <p><span className="font-bold">Programming Languages:</span> Python, JavaScript, Java</p>
+                    <p><span className="font-bold">Machine Learning & AI:</span> Supervised Learning, Classification, Regression, NLP(TF-IDF, Tokenization, Text Processing), Model Evaluation, Feature Engineering</p>
+                    <p><span className="font-bold">Currently Learning:</span> Deep Learning, Neural Networks, TensorFlow, Generative AI, Large Language Models (LLMs)</p>
+                    <p><span className="font-bold">Library & Tools:</span> scikit-learn, NumPy, Pandas, Matplotlib, NLTK</p>
+                    <p><span className="font-bold">Deployment and Tools:</span> Git, GitHub, VS Code</p>
+                    <p><span className="font-bold">Concepts:</span> Object-Oriented Programming (OOP), Algorithms, Software Development Life Cycle (SDLC), Agile</p>
                   </div>
                 </section>
 
-                {/* Coursework & Interests */}
+                {/* Additional Information */}
                 <div className="grid grid-cols-2 gap-8">
                   <section>
-                    <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Relevant Coursework</h2>
-                    <ul className="text-[14px] space-y-1 text-gray-800">
-                      <li>Data Structures and Algorithms</li>
-                      <li>Object-Oriented Programming</li>
-                      <li>Database Management Systems</li>
-                      <li>Operating Systems</li>
-                      <li>Software Engineering</li>
+                    <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Languages</h2>
+                    <ul className="text-[12px] space-y-0.5 text-gray-800">
+                      <li>English (Proficient)</li>
+                      <li>Hindi (Native)</li>
+                      <li>Assamese (Native)</li>
                     </ul>
                   </section>
                   <section>
-                    <h2 className="text-lg font-bold uppercase tracking-wider border-b border-gray-300 mb-3 pb-1">Technical Interests</h2>
-                    <ul className="text-[14px] space-y-1 text-gray-800">
+                    <h2 className="text-md font-bold uppercase tracking-wider border-b border-black mb-2 pb-0.5">Interests</h2>
+                    <ul className="text-[12px] space-y-0.5 text-gray-800">
                       <li>Artificial Intelligence</li>
                       <li>Machine Learning</li>
-                      <li>Human-Centered AI</li>
-                      <li>Software Development</li>
+                      <li>Natural Language Processing</li>
+                      <li>Generative AI</li>
+                      <li>Open Source</li>
                     </ul>
                   </section>
                 </div>
